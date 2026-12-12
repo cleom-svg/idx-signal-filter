@@ -1,6 +1,6 @@
 # IDX Signal Filter
 
-> For Indonesian retail investors who can't read 80+ stock news items a day: a daily!
+> For Indonesian retail investors who can't read 80+ stock news items a day: a daily
 > Telegram digest of only the IDX news backed by unusual price or volume moves.
 
 **Live dashboard:** https://cleom-svg.github.io/idx-signal-filter/
