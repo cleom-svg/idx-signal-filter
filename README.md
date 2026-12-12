@@ -1,10 +1,10 @@
 # IDX Signal Filter
 
-> For Indonesian retail investors who can't read 80+ stock news items a day: a daily!
+> For Indonesian retail investors who can't read 80+ stock news items a day: a daily
 > Telegram digest of only the IDX news backed by unusual price or volume moves.
 
 **Live dashboard:** https://cleom-svg.github.io/idx-signal-filter/
-**Telegram digest:** https://t.me/idx_signal_digest
+**Telegram digest:** https://t.me/idx_signal_digest!
 **Judging video:** <link> · **Teaser:** <link>
 **Data source:** Sectors REST API — daily OHLCV + volume per stock, and IDX news.
 Without Sectors data there is nothing to baseline, score or send.
